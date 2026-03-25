@@ -1,0 +1,33 @@
+Call Log - 2026-03-25 12:57:02
+Phone: +918171704606
+
+Q: Where are you?
+A: The clinic is open Monday to Saturday from 8 AM to 9 PM
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: Okay. Tell me about the healthcare plan.
+A: HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz
+
+Q: What services, they provide.
+A: Free ambulance service is available for emergencies within 10 kilometers of the clinic
+
+Q: Any other services?
+A: Free ambulance service is available for emergencies within 10 kilometers of the clinic
+
+Q: Can you tell me more about uh, the clinic?
+A: The clinic has a modern diagnostic laboratory with automated testing equipment
+
+Q: Okay.
+A: All patient information is kept strictly confidential as per the Medical Council of India guidelines
+
+Q: Can you tell me everything? What Health Care Plus cover? Or like their services. They are peace. They are emergency contact.
+A: HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India
+
+Q: About doctors.
+A: Rajesh Gupta is the Chief Medical Officer and a senior general physician with 20 years of experience
+
+Q: How many doctors are in the clinic?
+A: The clinic has a modern diagnostic laboratory with automated testing equipment
+

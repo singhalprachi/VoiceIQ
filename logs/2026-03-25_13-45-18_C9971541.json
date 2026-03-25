@@ -1,0 +1,41 @@
+{
+  "session_id": "c9971541-138d-44e2-bfa5-799ba635aa45",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 13:45:18",
+  "summary": {
+    "total_questions": 5,
+    "answered": 5,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "Who is this?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided in the document.",
+      "timestamp": "13:44:15"
+    },
+    {
+      "question": "Okay. So what all can you help me with?",
+      "answer": "Radiology and imaging services including X-ray, ultrasound, and MRI are available from 9 AM to 6 PM",
+      "timestamp": "13:44:29"
+    },
+    {
+      "question": "Tell me about the express services.",
+      "answer": "The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology",
+      "timestamp": "13:44:44"
+    },
+    {
+      "question": "Timings what is, what are the prices?",
+      "answer": "Consultation fees for a general physician visit is rupees 500",
+      "timestamp": "13:45:00"
+    },
+    {
+      "question": "Input.",
+      "answer": "Manager at care@healthcareplus",
+      "timestamp": "13:45:11"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

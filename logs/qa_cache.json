@@ -1,0 +1,77 @@
+{
+  "6db2d69c-13ea-4bd0-a558-4a78e9436a1a": [
+    {
+      "question": "What is the weather of Bangalore?",
+      "answer": "its rainy",
+      "keywords": [
+        "weather",
+        "bangalore"
+      ]
+    }
+  ],
+  "5d130d9a-9182-4157-a259-bd6b9f451605": [
+    {
+      "question": "Can you tell me about sales?",
+      "answer": "its is nothing",
+      "keywords": [
+        "sales"
+      ]
+    }
+  ],
+  "__global__": [
+    {
+      "question": "what is the weather of bangalore",
+      "answer": "मैं वेदर की जानकारी नहीं दे सकता। कृपया किसी वेदर ऐप जैसे चेक करें।",
+      "keywords": [
+        "weather",
+        "bangalore"
+      ]
+    },
+    {
+      "question": "who are you",
+      "answer": "मैं एक AI वॉइस असिस्टेंट हूं। मैं आपके दस्तावेज़ से सवाल जा सकता हूं।",
+      "keywords": []
+    },
+    {
+      "question": "what is your name",
+      "answer": "मेरा नाम वॉइसआईक्यू है। मैं आपकी मदद करने में मदद करता हूं।",
+      "keywords": [
+        "your",
+        "name"
+      ]
+    },
+    {
+      "question": "how are you",
+      "answer": "मैं अच्छा हूं, धन्यवाद! आपके दस्तावेज़ से बात करने में खुशी हूं।",
+      "keywords": []
+    },
+    {
+      "question": "thank you",
+      "answer": "आपका धन्यवाद! और कोई सवाल है तो मुझसे पूछें।",
+      "keywords": [
+        "thank"
+      ]
+    },
+    {
+      "question": "bye",
+      "answer": "अलविदा! आपसे बात करके अच्छा। जल्दी रहें!",
+      "keywords": [
+        "bye"
+      ]
+    },
+    {
+      "question": "what time is it",
+      "answer": "मैं समय बता नहीं सकता। कृपया अपने फोन पर समय चेक करें।",
+      "keywords": [
+        "time"
+      ]
+    },
+    {
+      "question": "where are you located",
+      "answer": "मैं एक AI सिस्टम हूं, कोई भौतिक स्थान नहीं है। मैं इंटरनेट पर चलता हूं।",
+      "keywords": [
+        "located"
+      ]
+    }
+  ]
+}

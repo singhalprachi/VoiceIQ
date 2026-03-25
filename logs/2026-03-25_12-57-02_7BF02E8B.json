@@ -1,0 +1,66 @@
+{
+  "session_id": "7bf02e8b-c031-4fd4-941e-4033083eb52a",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 12:57:02",
+  "summary": {
+    "total_questions": 10,
+    "answered": 10,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "Where are you?",
+      "answer": "The clinic is open Monday to Saturday from 8 AM to 9 PM",
+      "timestamp": "12:55:03"
+    },
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "12:55:13"
+    },
+    {
+      "question": "Okay. Tell me about the healthcare plan.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz",
+      "timestamp": "12:55:28"
+    },
+    {
+      "question": "What services, they provide.",
+      "answer": "Free ambulance service is available for emergencies within 10 kilometers of the clinic",
+      "timestamp": "12:55:46"
+    },
+    {
+      "question": "Any other services?",
+      "answer": "Free ambulance service is available for emergencies within 10 kilometers of the clinic",
+      "timestamp": "12:55:56"
+    },
+    {
+      "question": "Can you tell me more about uh, the clinic?",
+      "answer": "The clinic has a modern diagnostic laboratory with automated testing equipment",
+      "timestamp": "12:56:08"
+    },
+    {
+      "question": "Okay.",
+      "answer": "All patient information is kept strictly confidential as per the Medical Council of India guidelines",
+      "timestamp": "12:56:18"
+    },
+    {
+      "question": "Can you tell me everything? What Health Care Plus cover? Or like their services. They are peace. They are emergency contact.",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India",
+      "timestamp": "12:56:38"
+    },
+    {
+      "question": "About doctors.",
+      "answer": "Rajesh Gupta is the Chief Medical Officer and a senior general physician with 20 years of experience",
+      "timestamp": "12:56:42"
+    },
+    {
+      "question": "How many doctors are in the clinic?",
+      "answer": "The clinic has a modern diagnostic laboratory with automated testing equipment",
+      "timestamp": "12:56:54"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

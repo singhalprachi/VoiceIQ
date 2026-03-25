@@ -1,0 +1,85 @@
+{
+  "session_id": "e6387f91-a6a5-4cb8-a49d-8ff8dccb85dd",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 17:31:52",
+  "summary": {
+    "total_questions": 14,
+    "answered": 12,
+    "answered_from_cache": 0,
+    "unanswered": 2
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "17:28:57"
+    },
+    {
+      "question": "Is this clinic located?",
+      "answer": "[Section: Location and Contact] The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027. The main reception number is 011-4567-8900. The emergency helpline is 011-4567-8999 which is available 24 hours. Patients can also book appointments online at www.healthcareplus.in or by sending an email to appointments@healthcareplus.in.",
+      "timestamp": "17:29:10"
+    },
+    {
+      "question": "Can you tell me about the services?",
+      "answer": "[Section: Vaccination Services] HealthCare Plus provides all standard vaccinations for children and adults. [Section: Vaccination Services]",
+      "timestamp": "17:29:34"
+    },
+    {
+      "question": "Can you tell me about the reception number?",
+      "answer": "The main reception number is 011-4567-8900. The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027. The main reception number is 011-4567-8900. The emergency helpline is 011-4567-8999 which is available 24 hours. Patients can also book appointments online at www.healthcareplus.in or by sending an email to appointments@healthcareplus.in.",
+      "timestamp": "17:29:51"
+    },
+    {
+      "question": "Or does the email of Clinic?",
+      "answer": "[Section: Clinic Overview] HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.",
+      "timestamp": "17:30:01"
+    },
+    {
+      "question": "[OBJECTION:price] It's too expensive.",
+      "answer": "I understand your concern about the price. We offer flexible plans and the value you get is well worth the investment. Would you like me to explain what's included?",
+      "timestamp": "17:30:15"
+    },
+    {
+      "question": "[OBJECTION:not_interested] I'm not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "17:30:24"
+    },
+    {
+      "question": "What is the weather of Bangalore?",
+      "answer": "[Not found in document]",
+      "timestamp": "17:30:35"
+    },
+    {
+      "question": "Can you tell me more about the services which your clinic provide?",
+      "answer": "The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology. HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology. HealthCare Plus has a team of 35 experienced doctors and 80 support staff members. The clinic is open 7 days a week and serves over 500 patients daily.",
+      "timestamp": "17:30:47"
+    },
+    {
+      "question": "What is the weather of Bangalore?",
+      "answer": "its rainy",
+      "timestamp": "17:31:26"
+    },
+    {
+      "question": "What is the Healthcare Plus?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide",
+      "timestamp": "17:31:36"
+    },
+    {
+      "question": "Okay, thank you. That's it.",
+      "answer": "[Not found in document]",
+      "timestamp": "17:31:46"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "What is the weather of Bangalore?",
+      "timestamp": "17:31:52"
+    },
+    {
+      "question": "Okay, thank you. That's it.",
+      "timestamp": "17:31:52"
+    }
+  ]
+}

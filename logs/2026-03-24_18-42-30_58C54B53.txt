@@ -1,0 +1,48 @@
+Call Log - 2026-03-24 18:42:30
+Phone: +918171704606
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: Can you tell me about Healthcare Plus Clinic?
+A: HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.
+
+Q: Okay. Where is the location of the clinic?
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.
+
+Q: What is the cost of a full body Health, checkup?
+A: The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.
+
+Q: What are the OPD timing?
+A: The clinic is open Monday to Saturday from 8 AM to 9 PM.
+
+Q: What is the emergency helpline? Number?
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.
+
+Q: What is the emergency number of the clinic?
+A: HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.
+
+Q: Section number of the clinic.
+A: HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.
+
+Q: Book appointments.
+A: Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.
+
+Q: What facilities are available in the clinic?
+A: The clinic has a modern diagnostic laboratory with automated testing equipment.
+
+Q: What is included in the basic health? Checkup?
+A: The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.
+
+Q: What is included in the basic health package?
+A: The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.
+
+Q: Insurance companies are accepted.
+A: HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz. For cashless treatment patients must carry their insurance card and a valid photo ID.
+
+Q: What is?
+A: [Not found in document]
+
+Q: What is the weather of Florida?
+A: [Not found in document]
+

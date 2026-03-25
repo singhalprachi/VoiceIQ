@@ -1,0 +1,42 @@
+Call Log - 2026-03-24 19:11:09
+Phone: +918171704606
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: Can you tell me about the Healthcare Plus Clinic?
+A: [Not found in document]
+
+Q: okay understand uh what kind of healthcare plans, you have
+A: HealthCare Plus Clinic - Complete Information Guide.
+
+Q: okay, I understand  What kind of health care plans? You have
+A: The clinic offers several health checkup packages for different age groups.
+
+Q: Okay, can you explain it?
+A: [Not found in document]
+
+Q: no, I asked what kind of uh Health policy you have
+A: The clinic offers several health checkup packages for different age groups.
+
+Q: Uh, okay, can you elaborate it more?
+A: [Not found in document]
+
+Q: Keyboard.
+A: [Not found in document]
+
+Q: can you, uh,  Can you elaborate more about health policies?
+A: The clinic offers several health checkup packages for different age groups.
+
+Q: uh, okay and uh, where you located
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.
+
+Q: We can understand.  uh,  from where you called link.
+A: Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.
+
+Q: Uh, why you calling me?
+A: Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.
+
+Q: Why you called me? What is the purpose of calling?
+A: Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.
+

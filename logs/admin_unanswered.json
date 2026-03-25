@@ -1,0 +1,343 @@
+[
+  {
+    "session_id": "e6387f91-a6a5-4cb8-a49d-8ff8dccb85dd",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 17:31:52",
+    "questions": [
+      {
+        "question": "What is the weather of Bangalore?",
+        "timestamp": "17:31:52"
+      },
+      {
+        "question": "Okay, thank you. That's it.",
+        "timestamp": "17:31:52"
+      }
+    ]
+  },
+  {
+    "session_id": "e6387f91-a6a5-4cb8-a49d-8ff8dccb85dd",
+    "doc_id": "6db2d69c-13ea-4bd0-a558-4a78e9436a1a",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:01:53.928Z",
+    "questions": [
+      "Okay, thank you. That's it."
+    ]
+  },
+  {
+    "session_id": "e97b78d1-c27f-4acd-8f1c-a651d7ef84aa",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 17:56:51",
+    "questions": [
+      {
+        "question": "So, did they use?",
+        "timestamp": "17:56:51"
+      },
+      {
+        "question": "Can I explain this for me?",
+        "timestamp": "17:56:51"
+      }
+    ]
+  },
+  {
+    "session_id": "e97b78d1-c27f-4acd-8f1c-a651d7ef84aa",
+    "doc_id": "8f38a19d-3efe-41a0-979c-be883ff9a614",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:26:53.152Z",
+    "questions": [
+      "So, did they use?",
+      "Can I explain this for me?"
+    ]
+  },
+  {
+    "session_id": "e97b78d1-c27f-4acd-8f1c-a651d7ef84aa",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 17:56:54",
+    "questions": [
+      {
+        "question": "So, did they use?",
+        "timestamp": "17:56:54"
+      },
+      {
+        "question": "Can I explain this for me?",
+        "timestamp": "17:56:54"
+      }
+    ]
+  },
+  {
+    "session_id": "e97b78d1-c27f-4acd-8f1c-a651d7ef84aa",
+    "doc_id": "8f38a19d-3efe-41a0-979c-be883ff9a614",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:26:56.127Z",
+    "questions": [
+      "So, did they use?",
+      "Can I explain this for me?"
+    ]
+  },
+  {
+    "session_id": "c89e22e0-6112-46ee-9b6a-f58ae82ba805",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:12:31",
+    "questions": [
+      {
+        "question": "About.",
+        "timestamp": "18:12:31"
+      }
+    ]
+  },
+  {
+    "session_id": "c89e22e0-6112-46ee-9b6a-f58ae82ba805",
+    "doc_id": "41d5db78-351e-4d1d-9533-bdf1146bdd62",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:42:37.119Z",
+    "questions": [
+      "About."
+    ]
+  },
+  {
+    "session_id": "09a1ad19-683c-46f5-a4e5-5c8ad287724b",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:19:18",
+    "questions": [
+      {
+        "question": "I'm going just",
+        "timestamp": "18:19:18"
+      }
+    ]
+  },
+  {
+    "session_id": "09a1ad19-683c-46f5-a4e5-5c8ad287724b",
+    "doc_id": "defbe842-ebe5-41ca-a722-e8ebe95ca133",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:49:20.181Z",
+    "questions": [
+      "I'm going just"
+    ]
+  },
+  {
+    "session_id": "2575263f-221a-4c66-a3aa-72d04e5b195e",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:26:01",
+    "questions": [
+      {
+        "question": "Can you tell me about sales?",
+        "timestamp": "18:26:01"
+      },
+      {
+        "question": "Okay, thank you.",
+        "timestamp": "18:26:01"
+      }
+    ]
+  },
+  {
+    "session_id": "2575263f-221a-4c66-a3aa-72d04e5b195e",
+    "doc_id": "5d130d9a-9182-4157-a259-bd6b9f451605",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:56:03.312Z",
+    "questions": [
+      "Okay, thank you."
+    ]
+  },
+  {
+    "session_id": "2575263f-221a-4c66-a3aa-72d04e5b195e",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:26:04",
+    "questions": [
+      {
+        "question": "Can you tell me about sales?",
+        "timestamp": "18:26:04"
+      },
+      {
+        "question": "Okay, thank you.",
+        "timestamp": "18:26:04"
+      }
+    ]
+  },
+  {
+    "session_id": "2575263f-221a-4c66-a3aa-72d04e5b195e",
+    "doc_id": "5d130d9a-9182-4157-a259-bd6b9f451605",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T12:56:06.195Z",
+    "questions": [
+      "Okay, thank you."
+    ]
+  },
+  {
+    "session_id": "58c54b53-1b85-4810-879b-72712d9b09bf",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:42:30",
+    "questions": [
+      {
+        "question": "What is?",
+        "timestamp": "18:42:30"
+      },
+      {
+        "question": "What is the weather of Florida?",
+        "timestamp": "18:42:30"
+      }
+    ]
+  },
+  {
+    "session_id": "58c54b53-1b85-4810-879b-72712d9b09bf",
+    "doc_id": "8fe4218b-fc67-4d20-b3be-70c6eaf081fa",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T13:12:31.973Z",
+    "questions": [
+      "What is?",
+      "What is the weather of Florida?"
+    ]
+  },
+  {
+    "session_id": "58c54b53-1b85-4810-879b-72712d9b09bf",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:42:33",
+    "questions": [
+      {
+        "question": "What is?",
+        "timestamp": "18:42:33"
+      },
+      {
+        "question": "What is the weather of Florida?",
+        "timestamp": "18:42:33"
+      }
+    ]
+  },
+  {
+    "session_id": "58c54b53-1b85-4810-879b-72712d9b09bf",
+    "doc_id": "8fe4218b-fc67-4d20-b3be-70c6eaf081fa",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T13:12:34.934Z",
+    "questions": [
+      "What is?",
+      "What is the weather of Florida?"
+    ]
+  },
+  {
+    "session_id": "718af1ed-48a6-4dab-8c18-5cfd244e6d40",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:50:37",
+    "questions": [
+      {
+        "question": "is the",
+        "timestamp": "18:50:37"
+      },
+      {
+        "question": "What is the weather of Bangalore?",
+        "timestamp": "18:50:37"
+      }
+    ]
+  },
+  {
+    "session_id": "718af1ed-48a6-4dab-8c18-5cfd244e6d40",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:50:40",
+    "questions": [
+      {
+        "question": "is the",
+        "timestamp": "18:50:40"
+      },
+      {
+        "question": "What is the weather of Bangalore?",
+        "timestamp": "18:50:40"
+      }
+    ]
+  },
+  {
+    "session_id": "b79e1e97-5d3a-4fd7-98e5-cb7f9c7f7764",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:56:55",
+    "questions": [
+      {
+        "question": "Can you tell me about?",
+        "timestamp": "18:56:55"
+      },
+      {
+        "question": "I'm more interested.",
+        "timestamp": "18:56:55"
+      }
+    ]
+  },
+  {
+    "session_id": "b79e1e97-5d3a-4fd7-98e5-cb7f9c7f7764",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 18:56:58",
+    "questions": [
+      {
+        "question": "Can you tell me about?",
+        "timestamp": "18:56:58"
+      },
+      {
+        "question": "I'm more interested.",
+        "timestamp": "18:56:58"
+      }
+    ]
+  },
+  {
+    "session_id": "7d046a84-b074-4b0a-86e4-9064178656dc",
+    "phone": "+918171704606",
+    "doc_id": "healthcare_plus.txt",
+    "timestamp": "2026-03-24 19:11:09",
+    "questions": [
+      {
+        "question": "Can you tell me about the Healthcare Plus Clinic?",
+        "timestamp": "19:11:09"
+      },
+      {
+        "question": "Okay, can you explain it?",
+        "timestamp": "19:11:09"
+      },
+      {
+        "question": "Uh, okay, can you elaborate it more?",
+        "timestamp": "19:11:09"
+      },
+      {
+        "question": "Keyboard.",
+        "timestamp": "19:11:09"
+      }
+    ]
+  },
+  {
+    "session_id": "7d046a84-b074-4b0a-86e4-9064178656dc",
+    "doc_id": "0ae3e48a-3ce9-4128-82e5-6feec1aade26",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-24T13:41:11.427Z",
+    "questions": [
+      "Okay, can you explain it?",
+      "Uh, okay, can you elaborate it more?",
+      "Keyboard."
+    ]
+  },
+  {
+    "session_id": "288447a4-1f8e-468e-80bd-1aa4794bf9c4",
+    "doc_id": "13a1fb9e-b72f-4f9a-8daf-a06c13c4c3e0",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-25T11:00:46.912Z",
+    "questions": [
+      "Can you tell me about  Healthcare Plus?",
+      "What is what is the consultation fees?"
+    ]
+  },
+  {
+    "session_id": "67d196d1-91e9-4b63-8ca5-f8fc19bfcad3",
+    "doc_id": "de077e8d-1734-4ab7-9d93-b3c12b7cdf6b",
+    "phone": "+918171704606",
+    "timestamp": "2026-03-25T11:11:28.762Z",
+    "questions": [
+      "What is the consolation fees?",
+      "What is the consultation fee?",
+      "Can you tell me about the services?"
+    ]
+  }
+]

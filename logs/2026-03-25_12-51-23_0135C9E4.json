@@ -1,0 +1,71 @@
+{
+  "session_id": "0135c9e4-cf25-494a-acc6-0dc0c98ae270",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 12:51:23",
+  "summary": {
+    "total_questions": 11,
+    "answered": 11,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "Can you tell me more about Health Care Plus Clinic?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide",
+      "timestamp": "12:48:52"
+    },
+    {
+      "question": "What are the charges?",
+      "answer": "Consultation fees for a general physician visit is rupees 500",
+      "timestamp": "12:49:02"
+    },
+    {
+      "question": "Can you tell me more about their services?",
+      "answer": "The clinic has a modern diagnostic laboratory with automated testing equipment",
+      "timestamp": "12:49:13"
+    },
+    {
+      "question": "Services, uh, did provide in their regular checkup.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz",
+      "timestamp": "12:49:27"
+    },
+    {
+      "question": "Basically what Health Care Plus provides.",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India",
+      "timestamp": "12:49:46"
+    },
+    {
+      "question": "Um, can you tell me the emergency number?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301",
+      "timestamp": "12:50:00"
+    },
+    {
+      "question": "I want to know their reception number, or emergency number.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301",
+      "timestamp": "12:50:15"
+    },
+    {
+      "question": "How am I meant to be?",
+      "answer": "All patient information is kept strictly confidential as per the Medical Council of India guidelines",
+      "timestamp": "12:50:29"
+    },
+    {
+      "question": "[OBJECTION:not_interested] I am not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "12:50:49"
+    },
+    {
+      "question": "I think it's not that much good.",
+      "answer": "The clinic offers several health checkup packages for different age groups",
+      "timestamp": "12:51:03"
+    },
+    {
+      "question": "Can you elaborate about these different age group packages?",
+      "answer": "The clinic offers several health checkup packages for different age groups",
+      "timestamp": "12:51:14"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

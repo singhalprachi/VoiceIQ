@@ -1,0 +1,39 @@
+Call Log - 2026-03-24 18:19:18
+Phone: +918171704606
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: What is Healthcare Plus?
+A: HealthCare Plus Clinic - Complete Information Guide.
+
+Q: me brief about Health Care Plus
+A: The clinic offers several health checkup packages for different age groups.
+
+Q: Who tell me, tell me the location of the clinic.
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.
+
+Q: What is the reception number?
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.
+
+Q: I want to know the reception number.
+A: The phone number is 011-4567-8900
+
+Q: And it is the emergency number. Also,
+A: The emergency helpline is 011-4567-8900
+
+Q: Can you tell me about the insurance?  Provided by the or accepted by the clinic.
+A: HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz. For cashless treatment patients must carry their insurance card and a valid photo ID.
+
+Q: I'm going just
+A: [Not found in document]
+
+Q: [OBJECTION:not_interested] Not interested.
+A: I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.
+
+Q: Can you please believe to explain me about Healthcare Plus?
+A: HealthCare Plus Clinic - Complete Information Guide.
+
+Q: I want to know about Healthcare.
+A: HealthCare Plus Clinic - Complete Information Guide.
+

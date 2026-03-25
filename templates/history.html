@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoiceIQ — Call History</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:#f4f6f9; --surface:#fff; --surface2:#f8f9fc; --surface3:#f0f2f7;
+      --border:#e2e5ed; --blue:#6366f1; --blue-light:#eef2ff; --blue-dark:#4f46e5;
+      --green:#10b981; --green-light:#ecfdf5; --red:#ef4444; --red-light:#fef2f2;
+      --amber:#f59e0b; --amber-light:#fffbeb; --violet:#8b5cf6;
+      --text:#1e2433; --text-mid:#4b5563; --text-dim:#9ca3af;
+      --font-mono:'DM Mono',monospace; --font-sans:'DM Sans',sans-serif;
+      --shadow:0 4px 16px rgba(0,0,0,0.08); --shadow-sm:0 1px 3px rgba(0,0,0,0.06);
+      --radius:8px; --radius-lg:14px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:14px;}
+    ::-webkit-scrollbar{width:5px;} ::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px;}
+
+    /* Header */
+    .header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 28px;
+      display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:10;box-shadow:var(--shadow-sm);}
+    .header-logo{width:36px;height:36px;border-radius:10px;
+      background:linear-gradient(135deg,#6366f1,#8b5cf6);display:grid;place-items:center;color:white;font-size:16px;}
+    .header-title{font-size:16px;font-weight:700;}
+    .header-sub{font-family:var(--font-mono);font-size:10px;color:var(--text-dim);}
+    .nav-btns{margin-left:auto;display:flex;gap:8px;}
+    .nav-btn{padding:7px 14px;border-radius:var(--radius);border:1.5px solid var(--border);
+      background:var(--surface2);font-family:var(--font-mono);font-size:11px;color:var(--text-mid);
+      cursor:pointer;text-decoration:none;transition:all 0.2s;}
+    .nav-btn:hover{border-color:var(--blue);color:var(--blue);}
+    .nav-btn.active{background:var(--blue-light);border-color:var(--blue);color:var(--blue-dark);}
+
+    /* Container */
+    .container{max-width:1000px;margin:0 auto;padding:28px 20px;}
+
+    /* Stats */
+    .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px;}
+    .stat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);
+      padding:16px 20px;box-shadow:var(--shadow-sm);}
+    .stat-num{font-size:28px;font-weight:700;line-height:1;margin-bottom:4px;}
+    .stat-label{font-family:var(--font-mono);font-size:9px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;}
+    .stat-card.blue .stat-num{color:var(--blue);}
+    .stat-card.green .stat-num{color:var(--green);}
+    .stat-card.red .stat-num{color:var(--red);}
+    .stat-card.amber .stat-num{color:var(--amber);}
+
+    /* Filters */
+    .filters{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;align-items:center;}
+    .filter-input{padding:8px 14px;border:1.5px solid var(--border);border-radius:var(--radius);
+      background:var(--surface);font-family:var(--font-mono);font-size:12px;color:var(--text);
+      outline:none;transition:border-color 0.2s;}
+    .filter-input:focus{border-color:var(--blue);}
+    .filter-input::placeholder{color:var(--text-dim);}
+    .filter-select{padding:8px 14px;border:1.5px solid var(--border);border-radius:var(--radius);
+      background:var(--surface);font-family:var(--font-mono);font-size:12px;color:var(--text);
+      outline:none;cursor:pointer;}
+    .results-count{margin-left:auto;font-family:var(--font-mono);font-size:11px;color:var(--text-dim);}
+
+    /* Section label */
+    .section-label{font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:2px;
+      text-transform:uppercase;color:var(--text-dim);margin-bottom:12px;
+      display:flex;align-items:center;gap:8px;}
+    .section-label::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    /* Call cards */
+    .call-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);
+      margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow 0.2s;cursor:pointer;}
+    .call-card:hover{box-shadow:var(--shadow);}
+
+    .call-card-header{padding:14px 18px;display:flex;align-items:center;gap:14px;}
+    .call-avatar{width:40px;height:40px;border-radius:10px;background:var(--blue-light);
+      border:1.5px solid rgba(99,102,241,0.2);display:grid;place-items:center;
+      font-size:16px;flex-shrink:0;}
+    .call-phone{font-size:14px;font-weight:600;color:var(--text);}
+    .call-doc{font-family:var(--font-mono);font-size:10px;color:var(--text-dim);margin-top:2px;}
+    .call-time{font-family:var(--font-mono);font-size:11px;color:var(--text-dim);margin-left:auto;text-align:right;}
+    .call-date{font-size:10px;color:var(--text-dim);margin-top:2px;}
+
+    .call-meta{display:flex;gap:8px;padding:0 18px 14px;flex-wrap:wrap;}
+    .meta-chip{font-family:var(--font-mono);font-size:10px;padding:3px 10px;border-radius:100px;
+      border:1px solid;display:flex;align-items:center;gap:4px;}
+    .meta-chip.green{color:var(--green);border-color:rgba(16,185,129,0.25);background:var(--green-light);}
+    .meta-chip.red{color:var(--red);border-color:rgba(239,68,68,0.25);background:var(--red-light);}
+    .meta-chip.blue{color:var(--blue);border-color:rgba(99,102,241,0.25);background:var(--blue-light);}
+    .meta-chip.amber{color:var(--amber);border-color:rgba(245,158,11,0.25);background:var(--amber-light);}
+
+    /* Expanded detail */
+    .call-detail{display:none;border-top:1px solid var(--border);background:var(--surface2);}
+    .call-detail.open{display:block;}
+    .detail-tabs{display:flex;gap:0;border-bottom:1px solid var(--border);padding:0 18px;background:var(--surface);}
+    .detail-tab{padding:9px 14px;border:none;background:transparent;font-family:var(--font-mono);
+      font-size:11px;color:var(--text-dim);cursor:pointer;border-bottom:2px solid transparent;transition:all 0.2s;}
+    .detail-tab.active{color:var(--blue);border-bottom-color:var(--blue);}
+    .detail-body{padding:16px 18px;max-height:320px;overflow-y:auto;}
+
+    .qa-item{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:8px;}
+    .qa-q{padding:8px 12px;background:var(--surface3);border-bottom:1px solid var(--border);
+      display:flex;gap:8px;align-items:flex-start;}
+    .qa-a{padding:8px 12px;display:flex;gap:8px;align-items:flex-start;}
+    .qa-label{font-family:var(--font-mono);font-size:9px;font-weight:700;padding:2px 6px;
+      border-radius:4px;flex-shrink:0;margin-top:1px;text-transform:uppercase;}
+    .qa-label.q{color:var(--amber);background:var(--amber-light);border:1px solid rgba(245,158,11,0.2);}
+    .qa-label.a{color:var(--green);background:var(--green-light);border:1px solid rgba(16,185,129,0.2);}
+    .qa-label.miss{color:var(--red);background:var(--red-light);border:1px solid rgba(239,68,68,0.2);}
+    .qa-text{font-size:12px;color:var(--text-mid);line-height:1.5;}
+
+    .unanswered-row{display:flex;align-items:center;gap:10px;padding:8px 12px;
+      background:var(--red-light);border:1px solid rgba(239,68,68,0.15);border-radius:var(--radius);margin-bottom:6px;}
+    .unanswered-num{font-family:var(--font-mono);font-size:9px;font-weight:700;color:var(--red);
+      background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);padding:2px 6px;border-radius:4px;}
+
+    /* Empty */
+    .empty{text-align:center;padding:60px 20px;font-family:var(--font-mono);font-size:12px;color:var(--text-dim);}
+    .empty-icon{font-size:40px;margin-bottom:12px;}
+
+    /* Spinner */
+    .spinner{width:18px;height:18px;border:2px solid var(--border);border-top-color:var(--blue);
+      border-radius:50%;animation:spin 0.7s linear infinite;margin:40px auto;}
+    @keyframes spin{to{transform:rotate(360deg);}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+
+    /* Toast */
+    #toasts{position:fixed;bottom:20px;right:20px;z-index:9999;display:flex;flex-direction:column;gap:8px;}
+    .toast{padding:10px 16px;border-radius:var(--radius);font-family:var(--font-mono);font-size:11px;
+      animation:fadeUp 0.25s ease;box-shadow:var(--shadow);}
+    .toast.success{background:var(--green-light);border:1px solid rgba(16,185,129,0.25);color:var(--green);}
+    .toast.info{background:var(--blue-light);border:1px solid rgba(99,102,241,0.25);color:var(--blue);}
+
+    @media(max-width:640px){
+      .stats-row{grid-template-columns:repeat(2,1fr);}
+      .filters{flex-direction:column;}
+      .filter-input,.filter-select{width:100%;}
+    }
+  </style>
+</head>
+<body>
+<div id="toasts"></div>
+
+<header class="header">
+  <div class="header-logo">📞</div>
+  <div>
+    <div class="header-title">Call History</div>
+    <div class="header-sub">All past conversations</div>
+  </div>
+  <div class="nav-btns">
+    <a href="/" class="nav-btn">🎙 Agent</a>
+    <a href="/admin" class="nav-btn">⚙️ Admin</a>
+    <a href="/history" class="nav-btn active">📋 History</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat-card blue">
+      <div class="stat-num" id="statTotalCalls">—</div>
+      <div class="stat-label">📞 Total Calls</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-num" id="statTotalAnswered">—</div>
+      <div class="stat-label">✅ Total Answered</div>
+    </div>
+    <div class="stat-card red">
+      <div class="stat-num" id="statTotalUnanswered">—</div>
+      <div class="stat-label">❌ Total Missed</div>
+    </div>
+    <div class="stat-card amber">
+      <div class="stat-num" id="statTotalQuestions">—</div>
+      <div class="stat-label">💬 Total Questions</div>
+    </div>
+  </div>
+
+  <!-- Filters -->
+  <div class="filters">
+    <input class="filter-input" id="searchInput" placeholder="🔍 Search by phone or document..." oninput="filterCalls()" />
+    <select class="filter-select" id="sortSelect" onchange="filterCalls()">
+      <option value="newest">Newest First</option>
+      <option value="oldest">Oldest First</option>
+      <option value="most_questions">Most Questions</option>
+      <option value="most_unanswered">Most Unanswered</option>
+    </select>
+    <span class="results-count" id="resultsCount"></span>
+  </div>
+
+  <!-- Call list -->
+  <div class="section-label">Call Logs</div>
+  <div id="callList"><div class="spinner"></div></div>
+
+</div>
+
+<script>
+  let allLogs = [];
+  let activeTab = {};
+
+  async function loadHistory() {
+    try {
+      const res  = await fetch('/api/history');
+      const data = await res.json();
+      allLogs = data.logs || [];
+      renderStats(data.stats || {});
+      filterCalls();
+    } catch(e) {
+      document.getElementById('callList').innerHTML =
+        '<div class="empty"><div class="empty-icon">⚠️</div>Failed to load history.</div>';
+    }
+  }
+
+  function renderStats(s) {
+    document.getElementById('statTotalCalls').textContent      = s.total_calls      || 0;
+    document.getElementById('statTotalAnswered').textContent   = s.total_answered   || 0;
+    document.getElementById('statTotalUnanswered').textContent = s.total_unanswered || 0;
+    document.getElementById('statTotalQuestions').textContent  = s.total_questions  || 0;
+  }
+
+  function filterCalls() {
+    const q    = document.getElementById('searchInput').value.toLowerCase();
+    const sort = document.getElementById('sortSelect').value;
+
+    let filtered = allLogs.filter(log => {
+      return !q ||
+        (log.phone_number || '').toLowerCase().includes(q) ||
+        (log.document || '').toLowerCase().includes(q);
+    });
+
+    // Sort
+    filtered.sort((a, b) => {
+      if (sort === 'newest')         return new Date(b.call_time) - new Date(a.call_time);
+      if (sort === 'oldest')         return new Date(a.call_time) - new Date(b.call_time);
+      if (sort === 'most_questions') return (b.summary?.total_questions||0) - (a.summary?.total_questions||0);
+      if (sort === 'most_unanswered')return (b.summary?.unanswered||0) - (a.summary?.unanswered||0);
+      return 0;
+    });
+
+    document.getElementById('resultsCount').textContent = `${filtered.length} call${filtered.length !== 1 ? 's' : ''}`;
+    renderCalls(filtered);
+  }
+
+  function renderCalls(logs) {
+    const list = document.getElementById('callList');
+    if (!logs.length) {
+      list.innerHTML = '<div class="empty"><div class="empty-icon">📭</div>No calls found.</div>';
+      return;
+    }
+
+    list.innerHTML = '';
+    logs.forEach((log, i) => {
+      const s         = log.summary || {};
+      const answered  = s.answered || 0;
+      const cached    = s.answered_from_cache || 0;
+      const missed    = s.unanswered || 0;
+      const total     = s.total_questions || 0;
+      const callTime  = log.call_time ? new Date(log.call_time) : null;
+      const timeStr   = callTime ? callTime.toLocaleTimeString('en-IN', {hour:'2-digit', minute:'2-digit'}) : '—';
+      const dateStr   = callTime ? callTime.toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}) : '—';
+      const cardId    = 'card-' + i;
+
+      const card = document.createElement('div');
+      card.className = 'call-card';
+      card.innerHTML = `
+        <div class="call-card-header" onclick="toggleDetail('${cardId}')">
+          <div class="call-avatar">📞</div>
+          <div>
+            <div class="call-phone">${escHtml(log.phone_number || 'Unknown')}</div>
+            <div class="call-doc">📄 ${escHtml(log.document || '—')}</div>
+          </div>
+          <div class="call-time">
+            <div>${timeStr}</div>
+            <div class="call-date">${dateStr}</div>
+          </div>
+        </div>
+        <div class="call-meta" onclick="toggleDetail('${cardId}')">
+          <span class="meta-chip blue">💬 ${total} questions</span>
+          ${answered > 0  ? `<span class="meta-chip green">✅ ${answered} answered</span>` : ''}
+          ${cached > 0    ? `<span class="meta-chip amber">⚡ ${cached} cached</span>` : ''}
+          ${missed > 0    ? `<span class="meta-chip red">❌ ${missed} missed</span>` : ''}
+        </div>
+        <div class="call-detail" id="${cardId}">
+          <div class="detail-tabs">
+            <button class="detail-tab active" onclick="switchDetailTab('${cardId}', 'answered', event)">✅ Answered (${answered + cached})</button>
+            <button class="detail-tab" onclick="switchDetailTab('${cardId}', 'unanswered', event)">❌ Missed (${missed})</button>
+          </div>
+          <div class="detail-body" id="${cardId}-body">
+            ${renderAnswered(log)}
+          </div>
+        </div>
+      `;
+      list.appendChild(card);
+    });
+  }
+
+  function renderAnswered(log) {
+    const answered = [...(log.answered || []), ...(log.answered_from_cache || [])];
+    if (!answered.length) return '<div style="font-family:var(--font-mono);font-size:11px;color:var(--text-dim);padding:12px 0">No answered questions.</div>';
+    return answered.map((item, i) => `
+      <div class="qa-item">
+        <div class="qa-q">
+          <span class="qa-label q">Q${i+1}</span>
+          <span class="qa-text">${escHtml(item.question || '—')}</span>
+        </div>
+        <div class="qa-a">
+          <span class="qa-label a">A</span>
+          <span class="qa-text">${escHtml(item.answer || '—')}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function renderUnanswered(log) {
+    const missed = log.unanswered || [];
+    if (!missed.length) return '<div style="font-family:var(--font-mono);font-size:11px;color:var(--green);padding:12px 0">🎉 All questions were answered!</div>';
+    return missed.map((item, i) => `
+      <div class="unanswered-row">
+        <span class="unanswered-num">Q${i+1}</span>
+        <span style="font-size:12px;color:var(--text-mid)">${escHtml(item.question || item)}</span>
+        <span style="font-family:var(--font-mono);font-size:10px;color:var(--text-dim);margin-left:auto">${item.timestamp || ''}</span>
+      </div>
+    `).join('');
+  }
+
+  function toggleDetail(cardId) {
+    const el = document.getElementById(cardId);
+    el.classList.toggle('open');
+  }
+
+  function switchDetailTab(cardId, tab, event) {
+    event.stopPropagation();
+    // Update tab buttons
+    const tabs = document.querySelectorAll(`#${cardId} .detail-tab`);
+    tabs.forEach(t => t.classList.remove('active'));
+    event.target.classList.add('active');
+
+    // Find log for this card
+    const idx  = parseInt(cardId.split('-')[1]);
+    const logs = allLogs.filter(log => {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      return !q || (log.phone_number||'').toLowerCase().includes(q) || (log.document||'').toLowerCase().includes(q);
+    });
+    const log  = logs[idx];
+    const body = document.getElementById(cardId + '-body');
+
+    if (tab === 'answered') {
+      body.innerHTML = renderAnswered(log);
+    } else {
+      body.innerHTML = renderUnanswered(log);
+    }
+  }
+
+  function escHtml(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  function toast(msg, type = 'info') {
+    const t = document.createElement('div');
+    t.className = `toast ${type}`;
+    t.textContent = msg;
+    document.getElementById('toasts').appendChild(t);
+    setTimeout(() => t.remove(), 3000);
+  }
+
+  loadHistory();
+</script>
+</body>
+</html>

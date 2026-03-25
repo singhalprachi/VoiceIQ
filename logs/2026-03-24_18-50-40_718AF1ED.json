@@ -1,0 +1,80 @@
+{
+  "session_id": "718af1ed-48a6-4dab-8c18-5cfd244e6d40",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 18:50:40",
+  "summary": {
+    "total_questions": 13,
+    "answered": 11,
+    "answered_from_cache": 0,
+    "unanswered": 2
+  },
+  "answered": [
+    {
+      "question": "Can you tell me about Healthcare Plus Clinic?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:47:45"
+    },
+    {
+      "question": "What facilities are available in the clinic?",
+      "answer": "The clinic has a modern diagnostic laboratory with automated testing equipment.",
+      "timestamp": "18:47:57"
+    },
+    {
+      "question": "What is included in the basic health package?",
+      "answer": "The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.",
+      "timestamp": "18:48:08"
+    },
+    {
+      "question": "Corporate health package is available.",
+      "answer": "The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.",
+      "timestamp": "18:48:28"
+    },
+    {
+      "question": "Companies are accepted.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz. For cashless treatment patients must carry their insurance card and a valid photo ID.",
+      "timestamp": "18:48:43"
+    },
+    {
+      "question": "is the",
+      "answer": "[Not found in document]",
+      "timestamp": "18:49:00"
+    },
+    {
+      "question": "What is the consultation fees?",
+      "answer": "Consultation fees for a general physician visit is rupees 500. Specialist consultation charges are rupees 800 per visit.",
+      "timestamp": "18:49:09"
+    },
+    {
+      "question": "What is the weather of Bangalore?",
+      "answer": "[Not found in document]",
+      "timestamp": "18:49:23"
+    },
+    {
+      "question": "Okay, can you tell me more about their branches?",
+      "answer": "All patient information is kept strictly confidential as per the Medical Council of India guidelines. Patients have the right to know about their diagnosis, treatment options, and expected outcomes.",
+      "timestamp": "18:49:36"
+    },
+    {
+      "question": "okay, you tell me the basic package of",
+      "answer": "The clinic offers several health checkup packages for different age groups. The Basic Health Package costs rupees 1500 and includes blood sugar, lipid profile, complete blood count, urine test, and doctor consultation.",
+      "timestamp": "18:49:55"
+    },
+    {
+      "question": "Okay, what are the charges?",
+      "answer": "Consultation fees for a general physician visit is rupees 500. Specialist consultation charges are rupees 800 per visit.",
+      "timestamp": "18:50:18"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "is the",
+      "timestamp": "18:50:40"
+    },
+    {
+      "question": "What is the weather of Bangalore?",
+      "timestamp": "18:50:40"
+    }
+  ]
+}

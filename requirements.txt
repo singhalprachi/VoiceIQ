@@ -1,0 +1,21 @@
+# VoiceIQ — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ── Settings ──────────────────────────────────────────────────────────────────
+pydantic-settings==2.2.1
+
+# ── Twilio SDK ────────────────────────────────────────────────────────────────
+twilio==9.0.4
+
+# ── Document parsing ──────────────────────────────────────────────────────────
+pdfplumber==0.11.0          # PDF extraction (free, no API key)
+python-docx==1.1.0          # DOCX extraction
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+aiofiles==23.2.1

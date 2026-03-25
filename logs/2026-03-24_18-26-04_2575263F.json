@@ -1,0 +1,105 @@
+{
+  "session_id": "2575263f-221a-4c66-a3aa-72d04e5b195e",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 18:26:04",
+  "summary": {
+    "total_questions": 18,
+    "answered": 16,
+    "answered_from_cache": 0,
+    "unanswered": 2
+  },
+  "answered": [
+    {
+      "question": "When was Healthcare Plus Clinic, estimated?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:23:05"
+    },
+    {
+      "question": "Is it a multi-speciality or single Specialty Clinic?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:23:19"
+    },
+    {
+      "question": "How many patient does the clinics are daily?",
+      "answer": "The clinic is open 7 days a week and serves over 500 patients daily.",
+      "timestamp": "18:23:31"
+    },
+    {
+      "question": "Where is the main clinic located?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.",
+      "timestamp": "18:23:41"
+    },
+    {
+      "question": "Where is the emergency Branch located?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "18:23:49"
+    },
+    {
+      "question": "How can patient book appointments?",
+      "answer": "Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.",
+      "timestamp": "18:23:57"
+    },
+    {
+      "question": "Who is the orthopedic specialists?",
+      "answer": "The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.",
+      "timestamp": "18:24:14"
+    },
+    {
+      "question": "What are the clinic working hours?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:24:25"
+    },
+    {
+      "question": "What are the clinic working hours?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:24:32"
+    },
+    {
+      "question": "What are the OPD timings?",
+      "answer": "The clinic is open Monday to Saturday from 8 AM to 9 PM.",
+      "timestamp": "18:24:44"
+    },
+    {
+      "question": "Our full services available on Sunday.",
+      "answer": "HealthCare Plus provides all standard vaccinations for children and adults.",
+      "timestamp": "18:24:54"
+    },
+    {
+      "question": "Uh the the clinic is open on Sunday.",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.",
+      "timestamp": "18:25:06"
+    },
+    {
+      "question": "Can you tell me about sales?",
+      "answer": "[Not found in document]",
+      "timestamp": "18:25:19"
+    },
+    {
+      "question": "[OBJECTION:not_interested] I'm not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "18:25:27"
+    },
+    {
+      "question": "Can you tell me about sales?",
+      "answer": "its is nothing",
+      "timestamp": "18:25:49"
+    },
+    {
+      "question": "Okay, thank you.",
+      "answer": "[Not found in document]",
+      "timestamp": "18:25:56"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "Can you tell me about sales?",
+      "timestamp": "18:26:04"
+    },
+    {
+      "question": "Okay, thank you.",
+      "timestamp": "18:26:04"
+    }
+  ]
+}

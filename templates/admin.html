@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoiceIQ — Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6f9; --surface: #ffffff; --surface2: #f8f9fc;
+      --border: #e2e5ed; --blue: #6366f1; --blue-light: #eef2ff;
+      --blue-dark: #4f46e5; --green: #10b981; --green-light: #ecfdf5;
+      --red: #ef4444; --red-light: #fef2f2; --amber: #f59e0b;
+      --amber-light: #fffbeb; --text: #1e2433; --text-mid: #4b5563;
+      --text-dim: #9ca3af; --font-mono: 'DM Mono', monospace;
+      --font-sans: 'DM Sans', sans-serif;
+      --shadow: 0 4px 16px rgba(0,0,0,0.08);
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --radius: 8px; --radius-lg: 14px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 14px; }
+
+    /* Header */
+    .header {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 14px 28px; display: flex; align-items: center; gap: 14px;
+      position: sticky; top: 0; z-index: 10; box-shadow: var(--shadow-sm);
+    }
+    .header-logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      display: grid; place-items: center; color: white; font-size: 16px;
+    }
+    .header-title { font-size: 16px; font-weight: 700; color: var(--text); }
+    .header-sub { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); }
+    .back-btn {
+      margin-left: auto; padding: 7px 14px; border-radius: var(--radius);
+      border: 1.5px solid var(--border); background: var(--surface2);
+      font-family: var(--font-mono); font-size: 11px; color: var(--text-mid);
+      cursor: pointer; text-decoration: none; display: flex; align-items: center; gap: 6px;
+      transition: all 0.2s;
+    }
+    .back-btn:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* Layout */
+    .container { max-width: 900px; margin: 0 auto; padding: 28px 20px; }
+
+    /* Stats bar */
+    .stats-row {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 14px; margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-card-num { font-size: 32px; font-weight: 700; line-height: 1; margin-bottom: 4px; }
+    .stat-card-label { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 1px; }
+    .stat-card.red .stat-card-num { color: var(--red); }
+    .stat-card.amber .stat-card-num { color: var(--amber); }
+    .stat-card.green .stat-card-num { color: var(--green); }
+
+    /* Section */
+    .section-label {
+      font-family: var(--font-mono); font-size: 10px; font-weight: 500;
+      letter-spacing: 2px; text-transform: uppercase; color: var(--text-dim);
+      margin-bottom: 12px; display: flex; align-items: center; gap: 8px;
+    }
+    .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+    /* Question cards */
+    .q-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 12px;
+      box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
+    }
+    .q-card:hover { box-shadow: var(--shadow); }
+
+    .q-card-header {
+      padding: 14px 18px; display: flex; align-items: flex-start;
+      gap: 12px; background: var(--red-light);
+      border-bottom: 1px solid rgba(239,68,68,0.12);
+    }
+    .q-card.answered .q-card-header {
+      background: var(--green-light);
+      border-bottom-color: rgba(16,185,129,0.12);
+    }
+
+    .q-badge {
+      font-family: var(--font-mono); font-size: 9px; font-weight: 700;
+      padding: 3px 8px; border-radius: 4px; flex-shrink: 0; margin-top: 1px;
+      color: var(--red); background: rgba(239,68,68,0.1);
+      border: 1px solid rgba(239,68,68,0.2);
+    }
+    .q-card.answered .q-badge {
+      color: var(--green); background: rgba(16,185,129,0.1);
+      border-color: rgba(16,185,129,0.2);
+    }
+
+    .q-text { font-size: 13px; font-weight: 500; color: var(--text); flex: 1; line-height: 1.5; }
+
+    .q-meta {
+      display: flex; align-items: center; gap: 10px; margin-left: auto; flex-shrink: 0;
+    }
+    .q-count {
+      font-family: var(--font-mono); font-size: 10px; color: var(--text-dim);
+      background: var(--surface2); border: 1px solid var(--border);
+      padding: 2px 8px; border-radius: 100px;
+    }
+    .q-time { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); }
+
+    /* Answer form */
+    .q-card-body { padding: 16px 18px; }
+
+    .answered-text {
+      font-size: 13px; color: var(--text-mid); line-height: 1.6;
+      padding: 10px 14px; background: var(--green-light);
+      border: 1px solid rgba(16,185,129,0.15); border-radius: var(--radius);
+      margin-bottom: 10px;
+    }
+
+    .form-label {
+      font-family: var(--font-mono); font-size: 10px; font-weight: 500;
+      text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-mid);
+      margin-bottom: 6px; display: block;
+    }
+    textarea {
+      width: 100%; background: var(--surface2); border: 1.5px solid var(--border);
+      border-radius: var(--radius); padding: 10px 14px; color: var(--text);
+      font-family: var(--font-sans); font-size: 13px; line-height: 1.6;
+      resize: vertical; min-height: 80px; outline: none; transition: border-color 0.2s;
+    }
+    textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(99,102,241,0.08); }
+
+    .form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
+
+    .btn-save {
+      padding: 8px 20px; border-radius: var(--radius);
+      background: var(--green); border: 1.5px solid var(--green);
+      color: white; font-family: var(--font-mono); font-size: 11px;
+      font-weight: 600; cursor: pointer; transition: all 0.2s; letter-spacing: 0.5px;
+    }
+    .btn-save:hover { background: #059669; border-color: #059669; }
+    .btn-save:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-skip {
+      padding: 8px 16px; border-radius: var(--radius);
+      background: var(--surface2); border: 1.5px solid var(--border);
+      color: var(--text-mid); font-family: var(--font-mono); font-size: 11px;
+      cursor: pointer; transition: all 0.2s;
+    }
+    .btn-skip:hover { border-color: var(--text-dim); }
+
+    /* Caller info */
+    .caller-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .caller-chip {
+      font-family: var(--font-mono); font-size: 10px; color: var(--text-mid);
+      background: var(--surface2); border: 1px solid var(--border);
+      padding: 2px 10px; border-radius: 100px;
+    }
+
+    /* Toast */
+    #toasts { position: fixed; bottom: 20px; right: 20px; z-index: 9999; display: flex; flex-direction: column; gap: 8px; }
+    .toast {
+      padding: 10px 16px; border-radius: var(--radius); font-family: var(--font-mono);
+      font-size: 11px; font-weight: 500; animation: fadeUp 0.25s ease;
+      display: flex; align-items: center; gap: 8px; box-shadow: var(--shadow);
+    }
+    .toast.success { background: var(--green-light); border: 1px solid rgba(16,185,129,0.25); color: var(--green); }
+    .toast.error   { background: var(--red-light);   border: 1px solid rgba(239,68,68,0.25);  color: var(--red); }
+    .toast.info    { background: var(--blue-light);  border: 1px solid rgba(99,102,241,0.25); color: var(--blue); }
+
+    /* Empty state */
+    .empty-state {
+      text-align: center; padding: 60px 20px;
+      font-family: var(--font-mono); font-size: 12px; color: var(--text-dim);
+    }
+    .empty-state .empty-icon { font-size: 40px; margin-bottom: 12px; }
+
+    /* Spinner */
+    .spinner {
+      width: 16px; height: 16px; border: 2px solid var(--border);
+      border-top-color: var(--blue); border-radius: 50%;
+      animation: spin 0.7s linear infinite; margin: 40px auto;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+
+<div id="toasts"></div>
+
+<header class="header">
+  <div class="header-logo">⚙️</div>
+  <div>
+    <div class="header-title">Admin Panel</div>
+    <div class="header-sub">Unanswered Questions Management</div>
+  </div>
+  <a href="/" class="back-btn">← Back to App</a>
+</header>
+
+<div class="container">
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat-card red">
+      <div class="stat-card-num" id="totalUnanswered">—</div>
+      <div class="stat-card-label">❌ Total Unanswered</div>
+    </div>
+    <div class="stat-card amber">
+      <div class="stat-card-num" id="totalCalls">—</div>
+      <div class="stat-card-label">📞 Calls with Gaps</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-card-num" id="totalAnswered">0</div>
+      <div class="stat-card-label">✅ Answered by Admin</div>
+    </div>
+  </div>
+
+  <!-- Live Answer Section -->
+  <div class="section-label" style="margin-top: 30px; color: var(--blue);">🔴 Live Answer (During Call)</div>
+  <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 20px;">
+    <div style="display: grid; gap: 12px;">
+      <div>
+        <label class="form-label">Session ID</label>
+        <input type="text" id="liveSessionId" placeholder="Enter live session ID" style="width: 100%; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-mono); font-size: 12px;">
+      </div>
+      <div>
+        <label class="form-label">Question</label>
+        <input type="text" id="liveQuestion" placeholder="Enter unanswered question" style="width: 100%; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-mono); font-size: 12px;">
+      </div>
+      <div>
+        <label class="form-label">Answer</label>
+        <textarea id="liveAnswer" placeholder="Enter answer for this question" style="width: 100%; min-height: 80px; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-mono); font-size: 12px; resize: vertical;"></textarea>
+      </div>
+      <div style="display: flex; gap: 8px; align-items: flex-end;">
+        <button onclick="addLiveAnswer()" style="background: var(--blue); color: white; border: none; padding: 10px 16px; border-radius: var(--radius); font-family: var(--font-mono); font-size: 11px; cursor: pointer;">
+          🚀 Add Live Answer
+        </button>
+        <button onclick="clearLiveForm()" style="background: var(--surface2); color: var(--text); border: 1px solid var(--border); padding: 10px 16px; border-radius: var(--radius); font-family: var(--font-mono); font-size: 11px; cursor: pointer;">
+          Clear
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Unanswered Questions -->
+  <div class="section-label">Unanswered Questions</div>
+  <div id="questionList">
+    <div class="spinner"></div>
+  </div>
+
+</div>
+
+<script>
+  let allEntries = [];
+  let adminAnswered = 0;
+
+  // ── Load data ───────────────────────────────────────────────────────────────
+  async function loadData() {
+    try {
+      const res  = await fetch('/api/admin/unanswered');
+      const data = await res.json();
+      allEntries = data.entries || [];
+      renderStats(data);
+      renderQuestions(allEntries);
+    } catch (e) {
+      document.getElementById('questionList').innerHTML =
+        '<div class="empty-state"><div class="empty-icon">⚠️</div>Failed to load data.</div>';
+    }
+  }
+
+  function renderStats(data) {
+    document.getElementById('totalUnanswered').textContent = data.total_questions || 0;
+    document.getElementById('totalCalls').textContent = data.entries?.length || 0;
+    document.getElementById('totalAnswered').textContent = adminAnswered;
+  }
+
+  // ── Group questions by text (show frequency) ──────────────────────────────
+  function renderQuestions(entries) {
+    const list = document.getElementById('questionList');
+
+    // Flatten all questions with metadata
+    const qMap = {};
+    entries.forEach(entry => {
+      entry.questions.forEach(q => {
+        const key = q.toLowerCase().trim();
+        if (!qMap[key]) {
+          qMap[key] = { question: q, count: 0, callers: [], timestamps: [] };
+        }
+        qMap[key].count++;
+        if (entry.phone && !qMap[key].callers.includes(entry.phone)) {
+          qMap[key].callers.push(entry.phone);
+        }
+        qMap[key].timestamps.push(entry.timestamp);
+      });
+    });
+
+    const questions = Object.values(qMap).sort((a, b) => b.count - a.count);
+
+    if (!questions.length) {
+      list.innerHTML = `
+        <div class="empty-state">
+          <div class="empty-icon">🎉</div>
+          No unanswered questions yet!<br>All customer questions are being answered.
+        </div>`;
+      return;
+    }
+
+    list.innerHTML = '';
+    questions.forEach((item, i) => {
+      const cardId   = 'card-' + i;
+      const textaId  = 'ans-' + i;
+      const latest   = item.timestamps.sort().reverse()[0];
+      const dateStr  = latest ? new Date(latest).toLocaleDateString('en-IN', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }) : '—';
+
+      const card = document.createElement('div');
+      card.className = 'q-card';
+      card.id = cardId;
+      card.innerHTML = `
+        <div class="q-card-header">
+          <span class="q-badge">UNANSWERED</span>
+          <span class="q-text">${escHtml(item.question)}</span>
+          <div class="q-meta">
+            ${item.count > 1 ? `<span class="q-count">Asked ${item.count}x</span>` : ''}
+            <span class="q-time">${dateStr}</span>
+          </div>
+        </div>
+        <div class="q-card-body">
+          ${item.callers.length ? `
+            <div class="caller-chips">
+              <span style="font-family:var(--font-mono);font-size:10px;color:var(--text-dim)">Callers:</span>
+              ${item.callers.map(c => `<span class="caller-chip">${c}</span>`).join('')}
+            </div>
+            <br>` : ''}
+          <label class="form-label">Write Answer</label>
+          <textarea id="${textaId}" placeholder="Type the answer for this question..."></textarea>
+          <div class="form-actions">
+            <button class="btn-skip" onclick="skipQuestion('${cardId}')">Skip</button>
+            <button class="btn-save" onclick="saveAnswer('${cardId}', '${textaId}', '${escAttr(item.question)}')">
+              ✓ Save & Train Agent
+            </button>
+          </div>
+        </div>
+      `;
+      list.appendChild(card);
+    });
+  }
+
+  // ── Save answer ─────────────────────────────────────────────────────────────
+  async function saveAnswer(cardId, textaId, question) {
+    const answer = document.getElementById(textaId).value.trim();
+    if (!answer) { toast('Please write an answer first', 'error'); return; }
+
+    const btn = document.querySelector(`#${cardId} .btn-save`);
+    btn.disabled = true;
+    btn.textContent = 'Saving...';
+
+    try {
+      // Save to all doc caches (use first available doc)
+      const docsRes = await fetch('/api/docs');
+      const docs    = await docsRes.json();
+
+      if (!docs.length) {
+        toast('No documents uploaded yet — upload a document first', 'error');
+        btn.disabled = false;
+        btn.textContent = '✓ Save & Train Agent';
+        return;
+      }
+
+      // Save to cache for all docs
+      for (const doc of docs) {
+        await fetch('/api/add-answer', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ doc_id: doc.doc_id, question, answer }),
+        });
+      }
+
+      // Mark card as answered
+      const card = document.getElementById(cardId);
+      card.className = 'q-card answered';
+      card.querySelector('.q-card-header').style.background = 'var(--green-light)';
+      card.querySelector('.q-badge').textContent = '✓ ANSWERED';
+      card.querySelector('.q-card-body').innerHTML = `
+        <div class="answered-text">${escHtml(answer)}</div>
+        <div style="font-family:var(--font-mono);font-size:10px;color:var(--green)">
+          ✓ Agent will now answer this question in future calls
+        </div>
+      `;
+
+      adminAnswered++;
+      document.getElementById('totalAnswered').textContent = adminAnswered;
+      toast('Answer saved! Agent trained successfully.', 'success');
+      log(`Answer saved for: "${question}"`);
+
+    } catch (e) {
+      toast('Failed to save: ' + e.message, 'error');
+      btn.disabled = false;
+      btn.textContent = '✓ Save & Train Agent';
+    }
+  }
+
+  function skipQuestion(cardId) {
+    const card = document.getElementById(cardId);
+    card.style.opacity = '0.4';
+    card.style.pointerEvents = 'none';
+    toast('Question skipped', 'info');
+  }
+
+  // ── Utils ───────────────────────────────────────────────────────────────────
+  function escHtml(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function escAttr(s) {
+    return String(s).replace(/'/g,"\\'").replace(/"/g,'&quot;');
+  }
+  function toast(msg, type = 'info') {
+    const t = document.createElement('div');
+    t.className = `toast ${type}`;
+    t.textContent = msg;
+    document.getElementById('toasts').appendChild(t);
+    setTimeout(() => t.remove(), 3500);
+  }
+  function log(msg) { console.log('[Admin]', msg); }
+
+  // ── Boot ────────────────────────────────────────────────────────────────────
+  loadData();
+</script>
+</body>
+</html>

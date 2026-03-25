@@ -1,0 +1,21 @@
+{
+  "session_id": "fe5ed01b-64c1-4fc4-8aec-e3cb13d9a122",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 14:16:24",
+  "summary": {
+    "total_questions": 1,
+    "answered": 1,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "14:16:14"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

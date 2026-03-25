@@ -1,0 +1,81 @@
+{
+  "session_id": "09a1ad19-683c-46f5-a4e5-5c8ad287724b",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 18:19:18",
+  "summary": {
+    "total_questions": 13,
+    "answered": 12,
+    "answered_from_cache": 0,
+    "unanswered": 1
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "18:16:57"
+    },
+    {
+      "question": "What is Healthcare Plus?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:17:09"
+    },
+    {
+      "question": "me brief about Health Care Plus",
+      "answer": "The clinic offers several health checkup packages for different age groups.",
+      "timestamp": "18:17:20"
+    },
+    {
+      "question": "Who tell me, tell me the location of the clinic.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.",
+      "timestamp": "18:17:38"
+    },
+    {
+      "question": "What is the reception number?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "18:17:51"
+    },
+    {
+      "question": "I want to know the reception number.",
+      "answer": "The phone number is 011-4567-8900",
+      "timestamp": "18:18:03"
+    },
+    {
+      "question": "And it is the emergency number. Also,",
+      "answer": "The emergency helpline is 011-4567-8900",
+      "timestamp": "18:18:14"
+    },
+    {
+      "question": "Can you tell me about the insurance?  Provided by the or accepted by the clinic.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz. For cashless treatment patients must carry their insurance card and a valid photo ID.",
+      "timestamp": "18:18:30"
+    },
+    {
+      "question": "I'm going just",
+      "answer": "[Not found in document]",
+      "timestamp": "18:18:44"
+    },
+    {
+      "question": "[OBJECTION:not_interested] Not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "18:18:52"
+    },
+    {
+      "question": "Can you please believe to explain me about Healthcare Plus?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:19:04"
+    },
+    {
+      "question": "I want to know about Healthcare.",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:19:15"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "I'm going just",
+      "timestamp": "18:19:18"
+    }
+  ]
+}

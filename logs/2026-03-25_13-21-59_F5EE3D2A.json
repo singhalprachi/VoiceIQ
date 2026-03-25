@@ -1,0 +1,51 @@
+{
+  "session_id": "f5ee3d2a-0e43-44e3-8ec7-c66ce46d2a38",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 13:21:59",
+  "summary": {
+    "total_questions": 7,
+    "answered": 7,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "779.",
+      "answer": "2800 and includes gynecology consultation, mammography, pap smear, and hormonal tests",
+      "timestamp": "13:20:46"
+    },
+    {
+      "question": "Hello.",
+      "answer": "The clinic is open Monday to Saturday from 8 AM to 9 PM",
+      "timestamp": "13:20:50"
+    },
+    {
+      "question": "Okay, what kind of policy you have?",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz",
+      "timestamp": "13:21:00"
+    },
+    {
+      "question": "[OBJECTION:not_interested] Okay, I don't need this.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "13:21:11"
+    },
+    {
+      "question": "[OBJECTION:not_interested] No, no. I don't need this.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "13:21:23"
+    },
+    {
+      "question": "Uh, okay. Uh, let's explain",
+      "answer": "All patient information is kept strictly confidential as per the Medical Council of India guidelines",
+      "timestamp": "13:21:37"
+    },
+    {
+      "question": "What kind of guidelines?",
+      "answer": "All patient information is kept strictly confidential as per the Medical Council of India guidelines",
+      "timestamp": "13:21:48"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

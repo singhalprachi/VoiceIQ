@@ -1,0 +1,24 @@
+Call Log - 2026-03-25 14:22:25
+Phone: +918171704606
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: There is a location of Clinic.
+A: The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301
+
+Q: What is the concentration fees?
+A: Consultation fees for a general physician visit is rupees 500
+
+Q: Um, what insurance card did you use or accept?
+A: HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz
+
+Q: Can you tell me about your services?
+A: The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology
+
+Q: Can you tell me about your regular checkup package?
+A: The clinic offers several health checkup packages for different age groups
+
+Q: [OBJECTION:not_interested] Uh, I am not interested.
+A: I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.
+

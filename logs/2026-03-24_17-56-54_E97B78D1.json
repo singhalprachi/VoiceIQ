@@ -1,0 +1,115 @@
+{
+  "session_id": "e97b78d1-c27f-4acd-8f1c-a651d7ef84aa",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 17:56:54",
+  "summary": {
+    "total_questions": 20,
+    "answered": 18,
+    "answered_from_cache": 0,
+    "unanswered": 2
+  },
+  "answered": [
+    {
+      "question": "What is Healthcare?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "17:52:43"
+    },
+    {
+      "question": "What is the consultation fee?",
+      "answer": "Consultation fees for a general physician visit is rupees 500. Specialist consultation charges are rupees 800 per visit.",
+      "timestamp": "17:52:55"
+    },
+    {
+      "question": "What is healthcare clinics?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "17:53:09"
+    },
+    {
+      "question": "What is the location of Clinic?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "17:53:20"
+    },
+    {
+      "question": "[OBJECTION:not_interested] I'm not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "17:53:39"
+    },
+    {
+      "question": "Can you tell me more about the services?",
+      "answer": "HealthCare Plus provides all standard vaccinations for children and adults.",
+      "timestamp": "17:53:56"
+    },
+    {
+      "question": "So, did they use?",
+      "answer": "[Not found in document]",
+      "timestamp": "17:54:07"
+    },
+    {
+      "question": "Children's death.",
+      "answer": "HealthCare Plus provides all standard vaccinations for children and adults.",
+      "timestamp": "17:54:21"
+    },
+    {
+      "question": "Of insurance card.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz. For cashless treatment patients must carry their insurance card and a valid photo ID.",
+      "timestamp": "17:54:25"
+    },
+    {
+      "question": "How many doctors are in the clinic?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.",
+      "timestamp": "17:54:48"
+    },
+    {
+      "question": "Can you give me your reception number?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "17:55:10"
+    },
+    {
+      "question": "I want your emergency and reception number.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "17:55:30"
+    },
+    {
+      "question": "What is the timing of your clinic?",
+      "answer": "The clinic is open Monday to Saturday from 8 AM to 9 PM.",
+      "timestamp": "17:55:48"
+    },
+    {
+      "question": "Uh, that the clinic, uh, will open on Sunday.",
+      "answer": "The clinic is open 7 days a week and serves over 500 patients daily.",
+      "timestamp": "17:55:59"
+    },
+    {
+      "question": "Means there is no holiday on Sunday.",
+      "answer": "On Sundays the clinic operates from 9 AM to 2 PM for emergency cases only.",
+      "timestamp": "17:56:10"
+    },
+    {
+      "question": "Can you tell me more about the emergency word?",
+      "answer": "On Sundays the clinic operates from 9 AM to 2 PM for emergency cases only.",
+      "timestamp": "17:56:22"
+    },
+    {
+      "question": "Hello. There will be more information about Healthcare Plus.",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "17:56:34"
+    },
+    {
+      "question": "Can I explain this for me?",
+      "answer": "[Not found in document]",
+      "timestamp": "17:56:42"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "So, did they use?",
+      "timestamp": "17:56:54"
+    },
+    {
+      "question": "Can I explain this for me?",
+      "timestamp": "17:56:54"
+    }
+  ]
+}

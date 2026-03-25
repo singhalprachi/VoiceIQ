@@ -1,0 +1,18 @@
+Call Log - 2026-03-25 13:45:18
+Phone: +918171704606
+
+Q: Who is this?
+A: I am an AI voice assistant. I can answer your questions based on the information provided in the document.
+
+Q: Okay. So what all can you help me with?
+A: Radiology and imaging services including X-ray, ultrasound, and MRI are available from 9 AM to 6 PM
+
+Q: Tell me about the express services.
+A: The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology
+
+Q: Timings what is, what are the prices?
+A: Consultation fees for a general physician visit is rupees 500
+
+Q: Input.
+A: Manager at care@healthcareplus
+

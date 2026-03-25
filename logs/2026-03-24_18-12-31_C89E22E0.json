@@ -1,0 +1,76 @@
+{
+  "session_id": "c89e22e0-6112-46ee-9b6a-f58ae82ba805",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 18:12:31",
+  "summary": {
+    "total_questions": 12,
+    "answered": 11,
+    "answered_from_cache": 0,
+    "unanswered": 1
+  },
+  "answered": [
+    {
+      "question": "What is Healthcare Plus?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:10:13"
+    },
+    {
+      "question": "Tell me about Healthcare Plus.",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:10:24"
+    },
+    {
+      "question": "What is the information, please?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:10:32"
+    },
+    {
+      "question": "What is the consultation fees?",
+      "answer": "Consultation fees for a general physician visit is rupees 500. Specialist consultation charges are rupees 800 per visit.",
+      "timestamp": "18:10:41"
+    },
+    {
+      "question": "That is the location of Clinic.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.",
+      "timestamp": "18:10:55"
+    },
+    {
+      "question": "What services are present in the clinic.",
+      "answer": "The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.",
+      "timestamp": "18:11:08"
+    },
+    {
+      "question": "What is the emergency number?",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027.",
+      "timestamp": "18:11:29"
+    },
+    {
+      "question": "Reception number.",
+      "answer": "The phone number is 011-4567-8900",
+      "timestamp": "18:11:47"
+    },
+    {
+      "question": "Can you tell me about the email of the clinic?",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:12:00"
+    },
+    {
+      "question": "Insurance policy.",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz.",
+      "timestamp": "18:12:14"
+    },
+    {
+      "question": "About.",
+      "answer": "[Not found in document]",
+      "timestamp": "18:12:25"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "About.",
+      "timestamp": "18:12:31"
+    }
+  ]
+}

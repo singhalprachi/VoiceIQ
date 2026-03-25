@@ -1,0 +1,98 @@
+{
+  "session_id": "7d046a84-b074-4b0a-86e4-9064178656dc",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 19:11:09",
+  "summary": {
+    "total_questions": 17,
+    "answered": 13,
+    "answered_from_cache": 0,
+    "unanswered": 4
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "19:08:43"
+    },
+    {
+      "question": "Can you tell me about the Healthcare Plus Clinic?",
+      "answer": "[Not found in document]",
+      "timestamp": "19:08:57"
+    },
+    {
+      "question": "okay understand uh what kind of healthcare plans, you have",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "19:09:09"
+    },
+    {
+      "question": "okay, I understand  What kind of health care plans? You have",
+      "answer": "The clinic offers several health checkup packages for different age groups.",
+      "timestamp": "19:09:18"
+    },
+    {
+      "question": "Okay, can you explain it?",
+      "answer": "[Not found in document]",
+      "timestamp": "19:09:27"
+    },
+    {
+      "question": "no, I asked what kind of uh Health policy you have",
+      "answer": "The clinic offers several health checkup packages for different age groups.",
+      "timestamp": "19:09:39"
+    },
+    {
+      "question": "Uh, okay, can you elaborate it more?",
+      "answer": "[Not found in document]",
+      "timestamp": "19:09:50"
+    },
+    {
+      "question": "Keyboard.",
+      "answer": "[Not found in document]",
+      "timestamp": "19:09:58"
+    },
+    {
+      "question": "can you, uh,  Can you elaborate more about health policies?",
+      "answer": "The clinic offers several health checkup packages for different age groups.",
+      "timestamp": "19:10:06"
+    },
+    {
+      "question": "uh, okay and uh, where you located",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.",
+      "timestamp": "19:10:18"
+    },
+    {
+      "question": "We can understand.  uh,  from where you called link.",
+      "answer": "Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.",
+      "timestamp": "19:10:30"
+    },
+    {
+      "question": "Uh, why you calling me?",
+      "answer": "Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.",
+      "timestamp": "19:10:45"
+    },
+    {
+      "question": "Why you called me? What is the purpose of calling?",
+      "answer": "Patients can book appointments through three ways. First by calling the reception at 011-4567-8900 between 8 AM and 8 PM.",
+      "timestamp": "19:11:02"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "Can you tell me about the Healthcare Plus Clinic?",
+      "timestamp": "19:11:09"
+    },
+    {
+      "question": "Okay, can you explain it?",
+      "timestamp": "19:11:09"
+    },
+    {
+      "question": "Uh, okay, can you elaborate it more?",
+      "timestamp": "19:11:09"
+    },
+    {
+      "question": "Keyboard.",
+      "timestamp": "19:11:09"
+    }
+  ]
+}

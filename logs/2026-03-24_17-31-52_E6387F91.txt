@@ -1,0 +1,39 @@
+Call Log - 2026-03-24 17:31:52
+Phone: +918171704606
+
+Q: Who are you?
+A: I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?
+
+Q: Is this clinic located?
+A: [Section: Location and Contact] The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027. The main reception number is 011-4567-8900. The emergency helpline is 011-4567-8999 which is available 24 hours. Patients can also book appointments online at www.healthcareplus.in or by sending an email to appointments@healthcareplus.in.
+
+Q: Can you tell me about the services?
+A: [Section: Vaccination Services] HealthCare Plus provides all standard vaccinations for children and adults. [Section: Vaccination Services]
+
+Q: Can you tell me about the reception number?
+A: The main reception number is 011-4567-8900. The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301. The emergency branch is at 45 Rajouri Garden, New Delhi 110027. The main reception number is 011-4567-8900. The emergency helpline is 011-4567-8999 which is available 24 hours. Patients can also book appointments online at www.healthcareplus.in or by sending an email to appointments@healthcareplus.in.
+
+Q: Or does the email of Clinic?
+A: [Section: Clinic Overview] HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology.
+
+Q: [OBJECTION:price] It's too expensive.
+A: I understand your concern about the price. We offer flexible plans and the value you get is well worth the investment. Would you like me to explain what's included?
+
+Q: [OBJECTION:not_interested] I'm not interested.
+A: I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.
+
+Q: What is the weather of Bangalore?
+A: [Not found in document]
+
+Q: Can you tell me more about the services which your clinic provide?
+A: The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology. HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India. The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology. HealthCare Plus has a team of 35 experienced doctors and 80 support staff members. The clinic is open 7 days a week and serves over 500 patients daily.
+
+Q: What is the weather of Bangalore?
+A: its rainy
+
+Q: What is the Healthcare Plus?
+A: HealthCare Plus Clinic - Complete Information Guide
+
+Q: Okay, thank you. That's it.
+A: [Not found in document]
+

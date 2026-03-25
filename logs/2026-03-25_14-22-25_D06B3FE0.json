@@ -1,0 +1,51 @@
+{
+  "session_id": "d06b3fe0-afd6-49ba-8f8a-09eb04d00529",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-25 14:22:25",
+  "summary": {
+    "total_questions": 7,
+    "answered": 7,
+    "answered_from_cache": 0,
+    "unanswered": 0
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "14:20:47"
+    },
+    {
+      "question": "There is a location of Clinic.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301",
+      "timestamp": "14:21:05"
+    },
+    {
+      "question": "What is the concentration fees?",
+      "answer": "Consultation fees for a general physician visit is rupees 500",
+      "timestamp": "14:21:18"
+    },
+    {
+      "question": "Um, what insurance card did you use or accept?",
+      "answer": "HealthCare Plus accepts cashless treatment for patients covered under Star Health Insurance, HDFC Ergo, ICICI Lombard, New India Assurance, and Bajaj Allianz",
+      "timestamp": "14:21:30"
+    },
+    {
+      "question": "Can you tell me about your services?",
+      "answer": "The clinic provides comprehensive healthcare services including general medicine, pediatrics, gynecology, orthopedics, and dermatology",
+      "timestamp": "14:21:46"
+    },
+    {
+      "question": "Can you tell me about your regular checkup package?",
+      "answer": "The clinic offers several health checkup packages for different age groups",
+      "timestamp": "14:22:01"
+    },
+    {
+      "question": "[OBJECTION:not_interested] Uh, I am not interested.",
+      "answer": "I completely understand. May I just take a moment to share one key benefit that might be relevant for you? It will only take a few seconds.",
+      "timestamp": "14:22:12"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": []
+}

@@ -1,0 +1,65 @@
+{
+  "session_id": "b79e1e97-5d3a-4fd7-98e5-cb7f9c7f7764",
+  "phone_number": "+918171704606",
+  "document": "healthcare_plus.txt",
+  "call_time": "2026-03-24 18:56:55",
+  "summary": {
+    "total_questions": 10,
+    "answered": 8,
+    "answered_from_cache": 0,
+    "unanswered": 2
+  },
+  "answered": [
+    {
+      "question": "Who are you?",
+      "answer": "I am an AI voice assistant. I can answer your questions based on the information provided to me. How can I help you?",
+      "timestamp": "18:55:13"
+    },
+    {
+      "question": "Can you tell me briefly about Healthcare Plus?",
+      "answer": "HealthCare Plus Clinic - Complete Information Guide.",
+      "timestamp": "18:55:26"
+    },
+    {
+      "question": "Can you tell me about?",
+      "answer": "[Not found in document]",
+      "timestamp": "18:55:35"
+    },
+    {
+      "question": "Plus Clinic.",
+      "answer": "HealthCare Plus is a multi-specialty clinic established in 2015 in New Delhi, India.",
+      "timestamp": "18:55:39"
+    },
+    {
+      "question": "The leader is the location of Clinic.",
+      "answer": "The main clinic is located at Plot 22, Sector 18, Noida, Uttar Pradesh 201301.",
+      "timestamp": "18:55:50"
+    },
+    {
+      "question": "Sunday or not.",
+      "answer": "On Sundays the clinic operates from 9 AM to 2 PM for emergency cases only.",
+      "timestamp": "18:56:03"
+    },
+    {
+      "question": "Uh, in regular days, what is the timing of Clinic?",
+      "answer": "The clinic is open Monday to Saturday from 8 AM to 9 PM.",
+      "timestamp": "18:56:14"
+    },
+    {
+      "question": "I'm more interested.",
+      "answer": "[Not found in document]",
+      "timestamp": "18:56:25"
+    }
+  ],
+  "answered_from_cache": [],
+  "unanswered": [
+    {
+      "question": "Can you tell me about?",
+      "timestamp": "18:56:55"
+    },
+    {
+      "question": "I'm more interested.",
+      "timestamp": "18:56:55"
+    }
+  ]
+}
